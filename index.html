@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a0a0a">
+  <title>UMBRELLA CORP // B.O.W. DATABASE — Resident Evil Analiza</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Share+Tech+Mono&family=Special+Elite&family=Major+Mono+Display&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect fill='%230a0a0a' width='100' height='100'/%3E%3Cg fill='%23dc143c' transform='translate(50 50)'%3E%3Ccircle r='8'/%3E%3Cpath d='M0,-30 A25,25 0 0,1 22,12 L13,12 A15,15 0 0,0 0,-17 Z'/%3E%3Cpath d='M0,-30 A25,25 0 0,0 -22,12 L-13,12 A15,15 0 0,1 0,-17 Z' transform='rotate(120)'/%3E%3Cpath d='M0,-30 A25,25 0 0,0 -22,12 L-13,12 A15,15 0 0,1 0,-17 Z' transform='rotate(240)'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="grain"></div>
+
+  <div class="boot" id="boot">
+    <div class="boot-line">&gt; UMBRELLA CORPORATION // SECURE MAINFRAME</div>
+    <div class="boot-line" style="animation-delay:0.3s">&gt; Initializing connection.....</div>
+    <div class="boot-line ok" style="animation-delay:0.6s">&gt; [ OK ] Secure tunnel established</div>
+    <div class="boot-line" style="animation-delay:0.9s">&gt; Authenticating credentials.....</div>
+    <div class="boot-line warn" style="animation-delay:1.2s">&gt; [ WARN ] Bypassing primary firewall</div>
+    <div class="boot-line ok" style="animation-delay:1.5s">&gt; [ OK ] Access granted // Clearance Level 4</div>
+    <div class="boot-line" style="animation-delay:1.8s">&gt; Loading B.O.W. archive (318 records).....</div>
+    <div class="boot-line alert" style="animation-delay:2.1s">&gt; [ ALERT ] CLASSIFIED CONTENT</div>
+    <div class="boot-line ok" style="animation-delay:2.4s">&gt; [ OK ] Decryption complete</div>
+    <div class="boot-line" style="animation-delay:2.7s">&gt; Welcome, Operator.</div>
+  </div>
+
+  <nav class="nav">
+    <div class="nav-logo">
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="46" fill="none" stroke="#dc143c" stroke-width="2"/>
+        <path d="M50 8 A42 42 0 0 1 86 30 L50 50 Z" fill="#dc143c" opacity="0.9"/>
+        <path d="M86 30 A42 42 0 0 1 86 70 L50 50 Z" fill="#fff" opacity="0.95"/>
+        <path d="M86 70 A42 42 0 0 1 50 92 L50 50 Z" fill="#dc143c" opacity="0.9"/>
+        <path d="M50 92 A42 42 0 0 1 14 70 L50 50 Z" fill="#fff" opacity="0.95"/>
+        <path d="M14 70 A42 42 0 0 1 14 30 L50 50 Z" fill="#dc143c" opacity="0.9"/>
+        <path d="M14 30 A42 42 0 0 1 50 8 L50 50 Z" fill="#fff" opacity="0.95"/>
+        <circle cx="50" cy="50" r="6" fill="#0a0a0a"/>
+      </svg>
+      UMBRELLA // ARCHIVE
+    </div>
+    <div class="nav-status">
+      <span><span class="status-dot"></span>LIVE</span>
+      <span class="hide-sm">REC: 0318</span>
+      <span class="hide-sm" id="clock">--:--:--</span>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-grid"></div>
+    <svg class="float-bio f1" viewBox="0 0 100 100">
+      <g fill="#dc143c" transform="translate(50 50)">
+        <circle r="8"/>
+        <path d="M0,-30 A25,25 0 0,1 22,12 L13,12 A15,15 0 0,0 0,-17 Z"/>
+        <path d="M0,-30 A25,25 0 0,1 22,12 L13,12 A15,15 0 0,0 0,-17 Z" transform="rotate(120)"/>
+        <path d="M0,-30 A25,25 0 0,1 22,12 L13,12 A15,15 0 0,0 0,-17 Z" transform="rotate(240)"/>
+      </g>
+    </svg>
+    <svg class="float-bio f2" viewBox="0 0 100 100">
+      <g fill="#dc143c" transform="translate(50 50)">
+        <circle r="8"/>
+        <path d="M0,-30 A25,25 0 0,1 22,12 L13,12 A15,15 0 0,0 0,-17 Z"/>
+        <path d="M0,-30 A25,25 0 0,1 22,12 L13,12 A15,15 0 0,0 0,-17 Z" transform="rotate(120)"/>
+        <path d="M0,-30 A25,25 0 0,1 22,12 L13,12 A15,15 0 0,0 0,-17 Z" transform="rotate(240)"/>
+      </g>
+    </svg>
+
+    <div class="hero-content">
+      <div class="hero-tag">CLASSIFIED // BIOWEAPONS DATABASE</div>
+      <h1 class="hero-title">
+        <span class="glitch">B.O.W.</span>
+        <br>
+        <span class="glitch">ARCHIVE</span>
+      </h1>
+      <p class="hero-sub">
+        Analiza 318 bio-organskih oružja iz Resident Evil serijala —
+        sintetizovani podaci o virusima, mutacijama i klasifikaciji
+        kroz tri decenije bioterorističkih incidenata.
+      </p>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-num" data-target="318">0</div>
+          <div class="hero-stat-label">Total Entries</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num" data-target="11">0</div>
+          <div class="hero-stat-label">Virus Strains</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num" data-target="16">0</div>
+          <div class="hero-stat-label">Outbreaks Logged</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num" data-target="130">0</div>
+          <div class="hero-stat-label">Bosses Recorded</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section viruses">
+    <div class="section-tag">[ 01 ] VIRAL STRAINS</div>
+    <h2 class="section-title">Pathogen Distribution</h2>
+    <p class="section-sub">
+      Hijerarhija virusa po broju derivativnih bioloških entiteta.
+      T-virus dominira historijski; Mold predstavlja najnoviju generaciju.
+    </p>
+
+    <div class="virus-grid">
+      <div class="virus-row" data-pct="100">
+        <div class="virus-name">T-VIRUS</div>
+        <div class="virus-bar"><div class="virus-bar-fill"></div></div>
+        <div class="virus-count">101<small class="virus-pct">31.8%</small></div>
+      </div>
+      <div class="virus-row" data-pct="72.3">
+        <div class="virus-name">LAS PLAGAS</div>
+        <div class="virus-bar"><div class="virus-bar-fill"></div></div>
+        <div class="virus-count">73<small class="virus-pct">23.0%</small></div>
+      </div>
+      <div class="virus-row" data-pct="49.5">
+        <div class="virus-name">MOLD</div>
+        <div class="virus-bar"><div class="virus-bar-fill"></div></div>
+        <div class="virus-count">50<small class="virus-pct">15.7%</small></div>
+      </div>
+      <div class="virus-row" data-pct="29.7">
+        <div class="virus-name">C-VIRUS</div>
+        <div class="virus-bar"><div class="virus-bar-fill"></div></div>
+        <div class="virus-count">30<small class="virus-pct">9.4%</small></div>
+      </div>
+      <div class="virus-row" data-pct="20.8">
+        <div class="virus-name">UROBOROS</div>
+        <div class="virus-bar"><div class="virus-bar-fill"></div></div>
+        <div class="virus-count">21<small class="virus-pct">6.6%</small></div>
+      </div>
+      <div class="virus-row" data-pct="12.9">
+        <div class="virus-name">T-ABYSS</div>
+        <div class="virus-bar"><div class="virus-bar-fill"></div></div>
+        <div class="virus-count">13<small class="virus-pct">4.1%</small></div>
+      </div>
+      <div class="virus-row" data-pct="11.9">
+        <div class="virus-name">G-VIRUS</div>
+        <div class="virus-bar"><div class="virus-bar-fill"></div></div>
+        <div class="virus-count">12<small class="virus-pct">3.8%</small></div>
+      </div>
+      <div class="virus-row" data-pct="6.9">
+        <div class="virus-name">T-VERONICA</div>
+        <div class="virus-bar"><div class="virus-bar-fill"></div></div>
+        <div class="virus-count">7<small class="virus-pct">2.2%</small></div>
+      </div>
+      <div class="virus-row" data-pct="5.9">
+        <div class="virus-name">PROGENITOR</div>
+        <div class="virus-bar"><div class="virus-bar-fill"></div></div>
+        <div class="virus-count">6<small class="virus-pct">1.9%</small></div>
+      </div>
+      <div class="virus-row" data-pct="4.0">
+        <div class="virus-name">T-G HYBRID</div>
+        <div class="virus-bar"><div class="virus-bar-fill"></div></div>
+        <div class="virus-count">4<small class="virus-pct">1.3%</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section categories">
+    <div class="section-tag">[ 02 ] MUTATION TYPES</div>
+    <h2 class="section-title">Taxonomy Breakdown</h2>
+    <p class="section-sub">
+      Klasifikacija po tipu mutacije. B.O.W. (bio-organsko oružje)
+      je dominantna kategorija, dok zombi-tipovi čine relativno
+      manji udio uprkos njihovoj kulturološkoj prepoznatljivosti.
+    </p>
+
+    <div class="cat-grid">
+      <div class="cat-card">
+        <svg class="cat-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M24 4 L40 14 L40 34 L24 44 L8 34 L8 14 Z"/>
+          <circle cx="24" cy="24" r="6"/>
+          <path d="M24 4 L24 18 M40 14 L28 22 M40 34 L28 26 M24 44 L24 30 M8 34 L20 26 M8 14 L20 22"/>
+        </svg>
+        <div class="cat-name">B.O.W.</div>
+        <div class="cat-count">155</div>
+        <div class="cat-pct">48.7% korpusa</div>
+      </div>
+      <div class="cat-card">
+        <svg class="cat-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="24" cy="14" r="6"/>
+          <path d="M14 44 Q14 28 24 28 Q34 28 34 44"/>
+          <path d="M20 20 L18 24 M28 20 L30 24"/>
+        </svg>
+        <div class="cat-name">Zaraženi čovjek</div>
+        <div class="cat-count">65</div>
+        <div class="cat-pct">20.4% korpusa</div>
+      </div>
+      <div class="cat-card">
+        <svg class="cat-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M8 30 Q8 20 16 18 Q20 10 24 18 Q28 10 32 18 Q40 20 40 30 Q40 38 24 38 Q8 38 8 30"/>
+          <circle cx="18" cy="26" r="1.5" fill="currentColor"/>
+          <circle cx="30" cy="26" r="1.5" fill="currentColor"/>
+        </svg>
+        <div class="cat-name">Životinja</div>
+        <div class="cat-count">35</div>
+        <div class="cat-pct">11.0% korpusa</div>
+      </div>
+      <div class="cat-card">
+        <svg class="cat-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="24" cy="20" r="10"/>
+          <circle cx="20" cy="18" r="2" fill="currentColor"/>
+          <circle cx="28" cy="18" r="2" fill="currentColor"/>
+          <path d="M18 24 L20 26 L22 24 L24 26 L26 24 L28 26 L30 24"/>
+          <path d="M16 38 L24 32 L32 38"/>
+        </svg>
+        <div class="cat-name">Zombi</div>
+        <div class="cat-count">29</div>
+        <div class="cat-pct">9.1% korpusa</div>
+      </div>
+      <div class="cat-card">
+        <svg class="cat-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
+          <ellipse cx="24" cy="24" rx="8" ry="12"/>
+          <path d="M16 18 L8 12 M32 18 L40 12 M16 24 L6 24 M32 24 L42 24 M16 30 L8 36 M32 30 L40 36"/>
+          <circle cx="22" cy="20" r="1" fill="currentColor"/>
+          <circle cx="26" cy="20" r="1" fill="currentColor"/>
+        </svg>
+        <div class="cat-name">Insekt</div>
+        <div class="cat-count">26</div>
+        <div class="cat-pct">8.2% korpusa</div>
+      </div>
+      <div class="cat-card">
+        <svg class="cat-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M24 42 L24 24"/>
+          <path d="M24 24 Q14 20 16 12 Q22 14 24 24"/>
+          <path d="M24 24 Q34 20 32 12 Q26 14 24 24"/>
+          <path d="M24 30 Q18 28 18 22"/>
+          <path d="M24 30 Q30 28 30 22"/>
+        </svg>
+        <div class="cat-name">Biljka / Drugo</div>
+        <div class="cat-count">8</div>
+        <div class="cat-pct">2.5% korpusa</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section boss-section">
+    <div class="section-tag" style="justify-content:center">[ 03 ] THREAT ASSESSMENT</div>
+    <h2 class="section-title">Boss-Class Ratio</h2>
+    <div class="boss-big" id="bossPct">0%</div>
+    <p class="boss-context">
+      <strong style="color:var(--red-warn)">40.9%</strong> svih registrovanih entiteta klasificirano je kao
+      <em>imenovani protivnik</em> — primarna prijetnja zahtijeva
+      direktnu eliminaciju. <strong style="color:var(--red-warn)">Mold</strong> strain ima najveći
+      udio bosseva (50%) među svim virusima.
+    </p>
+    <div class="boss-note">// 130 OD 318 ENTITETA // KRITIČNA PRIJETNJA</div>
+  </section>
+
+  <section class="section ml-section">
+    <div class="section-tag">[ 04 ] PREDICTIVE MODEL</div>
+    <h2 class="section-title">Random Forest Classifier</h2>
+    <p class="section-sub">
+      Model treniran da predvidi boss-status entiteta na osnovu virusa,
+      kategorije, igre i godine. 200 stabala odlučivanja, maksimalna
+      dubina 10, balansirane klase.
+    </p>
+
+    <div class="ml-grid">
+      <div class="ml-panel">
+        <div class="ml-panel-title">CONFUSION MATRIX</div>
+        <div class="cm-grid">
+          <div></div>
+          <div class="cm-label">PRED: REGULAR</div>
+          <div class="cm-label">PRED: BOSS</div>
+          <div class="cm-label" style="writing-mode:vertical-rl">ACT: REGULAR</div>
+          <div class="cm-cell tn">26<small>TRUE NEG</small></div>
+          <div class="cm-cell fp">21<small>FALSE POS</small></div>
+          <div class="cm-label" style="writing-mode:vertical-rl">ACT: BOSS</div>
+          <div class="cm-cell fn">9<small>FALSE NEG</small></div>
+          <div class="cm-cell tp">24<small>TRUE POS</small></div>
+        </div>
+      </div>
+
+      <div class="ml-panel">
+        <div class="ml-panel-title">FEATURE IMPORTANCE</div>
+        <div class="feat-list">
+          <div class="feat-row" data-val="100">
+            <div class="feat-name">VIRUS</div>
+            <div class="feat-bar"><div class="feat-bar-fill"></div></div>
+            <div class="feat-val">0.42</div>
+          </div>
+          <div class="feat-row" data-val="62">
+            <div class="feat-name">KATEGORIJA</div>
+            <div class="feat-bar"><div class="feat-bar-fill"></div></div>
+            <div class="feat-val">0.26</div>
+          </div>
+          <div class="feat-row" data-val="45">
+            <div class="feat-name">IGRA</div>
+            <div class="feat-bar"><div class="feat-bar-fill"></div></div>
+            <div class="feat-val">0.19</div>
+          </div>
+          <div class="feat-row" data-val="31">
+            <div class="feat-name">GODINA</div>
+            <div class="feat-bar"><div class="feat-bar-fill"></div></div>
+            <div class="feat-val">0.13</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="model-stats">
+      <div class="model-stat">
+        <div class="model-stat-val">62.5%</div>
+        <div class="model-stat-lbl">Test Accuracy</div>
+      </div>
+      <div class="model-stat">
+        <div class="model-stat-val">65.5%</div>
+        <div class="model-stat-lbl">5-Fold CV</div>
+      </div>
+      <div class="model-stat">
+        <div class="model-stat-val">0.73</div>
+        <div class="model-stat-lbl">Boss Recall</div>
+      </div>
+      <div class="model-stat">
+        <div class="model-stat-val">0.74</div>
+        <div class="model-stat-lbl">Reg. Precision</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section timeline">
+    <div class="section-tag">[ 05 ] CHRONOLOGY</div>
+    <h2 class="section-title">Outbreak Timeline</h2>
+    <p class="section-sub">
+      Broj novih entiteta po godini izlaska igre. Vrhovi: 2012 (RE6 + Revelations),
+      2021 (Village), 2023 (RE4 Remake).
+    </p>
+
+    <div class="timeline-track" id="timeline"></div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-logo">
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="46" fill="none" stroke="#dc143c" stroke-width="2"/>
+        <path d="M50 8 A42 42 0 0 1 86 30 L50 50 Z" fill="#dc143c"/>
+        <path d="M86 30 A42 42 0 0 1 86 70 L50 50 Z" fill="#fff"/>
+        <path d="M86 70 A42 42 0 0 1 50 92 L50 50 Z" fill="#dc143c"/>
+        <path d="M50 92 A42 42 0 0 1 14 70 L50 50 Z" fill="#fff"/>
+        <path d="M14 70 A42 42 0 0 1 14 30 L50 50 Z" fill="#dc143c"/>
+        <path d="M14 30 A42 42 0 0 1 50 8 L50 50 Z" fill="#fff"/>
+        <circle cx="50" cy="50" r="6" fill="#0a0a0a"/>
+      </svg>
+      UMBRELLA CORP
+    </div>
+    <div class="footer-text">
+      // END OF TRANSMISSION //<br>
+      Case Study II — UuAP 2025/2026<br>
+      Mentor: mr. Selena Kurtić, dipl.ing.el.<br>
+      ©Harun Jaganjac 2026
+    </div>
+  </footer>
+  <script src="script.js"></script>
+
+</body>
+</html>
